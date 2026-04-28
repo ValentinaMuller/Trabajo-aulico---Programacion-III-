@@ -4,13 +4,17 @@ public class Moto extends Vehiculo {
     public Moto(String marca, String modelo, int cilindrada) {
         super(marca, modelo);
         this.cilindrada = cilindrada;
-}
+    }
 
-@Override
+    public int getCilindrada() {
+        return cilindrada;
+    }
+
+    @Override
     public void mostrarDatos() {
         System.out.println("Moto");
-        System.out.println("Marca: " + marca);
-        System.out.println("Modelo: " + modelo);
-        System.out.println("Cilindrada: " + cilindrada);
+        System.out.println("Marca: " + getMarca());
+        System.out.println("Modelo: " + getModelo());
+        System.out.println("Cilindrada: " + getCilindrada());
     }
 }
